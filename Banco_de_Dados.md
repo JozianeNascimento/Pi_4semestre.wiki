@@ -1,0 +1,2 @@
+# Banco de Dados
+O banco de dados do projeto utiliza, por questões de compatibilidade e de velocidade o SGBD  não relacional [MongoDB](https://www.mongodb.com/home) MongoDB e NodeJs falam a mesma língua  e  a aplicação necessita de escalabilidade para uma boa performance
