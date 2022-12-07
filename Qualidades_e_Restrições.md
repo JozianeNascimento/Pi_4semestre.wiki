@@ -6,4 +6,10 @@
 - Construído sob tecnologias populares, e muito estáveis no mercado;
 - Partes mais sensíveis e centrais do sistema estão cobertas por testes usando Selenium  
 # Restrições
-- Usuário e contato indicado para envio de alerta precisam instalar o Telegraf em seu dispositivo móvel
+* É necessária a conexão com internet para utilização do App.
+* A informação pessoal do usuário será armazenada no banco de dados.
+* O Front-End será desenvolvido utilizando o framework Bootstrap, que utiliza a linguagem JavaScript.
+* O Back-End será feito em JavaScript, utilizando Node-js. 
+* Os dados do Front-End serão enviados via axios para o Back-End.
+* Os dados extraídos do Front-End serão armazenados no banco de dados MongoDB.
+
