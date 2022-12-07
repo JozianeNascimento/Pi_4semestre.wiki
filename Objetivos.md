@@ -1,1 +1,1 @@
-Criar uma solução inovadora   para  proteger pessoas  com risco de ser agredidas   fisica ou sexual,  que elas possam pedir ajuda para uma pessoa de confiança de forma rápida sem chamar atenção do agressor através da geolocalização
+Projetar uma aplicação em Nodejs para envio de alerta  para um contato  de confiança do usuário constando a geolocalização para o contato  ir até o usuário ajuda-lo 
