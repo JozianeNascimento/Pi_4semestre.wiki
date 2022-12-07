@@ -8,7 +8,7 @@ O Product Backlog é uma lista ordenada de todos os requisitos que se tem conhec
  # Scrum Master <br>
 <p> O Scrum Master é responsável por potencializar o trabalho da equipe e garantir que todos entendam e apliquem os princípios.
 É o Scrum Master que facilita diversos processos do Scrum, como as daily meetings, reuniões de planejamento de Sprint, produção de relatórios, review, retrospectiva e refinamento. </p>
- #  Sprints
+ # Sprints <br>
 É um período de tempo limitado a um mês ou menos, no qual uma versão incremental e usável de um produto é desenvolvida.
 Optamos por Sprints semanais visto a  equipe reduzida assim como o tempo  estava reduzido.<br>
 #  Equipe <br>
