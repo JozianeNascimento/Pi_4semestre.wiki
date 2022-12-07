@@ -7,8 +7,8 @@ O Product Backlog é uma lista ordenada de todos os requisitos que se tem conhec
 <p> O Product Owner, ou PO, é o membro de um time que utiliza Scrum (ou alguma técnica similar) para definir estórias e priorizar o backlog de um produto ou projeto. Ele é responsável por manter a integridade conceitual das novas funcionalidades, bugs ou melhorias, para que essas sigam uma visão definida para o produto ou projeto. Além disso, ele também é responsável pela qualidade final das entregas, sendo o único que deve ter poder de aceitar estórias como concluídas.</p>
 # Scrum Master <br>
 O Scrum Master é responsável por potencializar o trabalho da equipe e garantir que todos entendam e apliquem os princípios.
-É o Scrum Master que facilita diversos processos do Scrum, como as daily meetings, reuniões de planejamento de Sprint, produção de relatórios, review, retrospectiva e refinamento.
-# Sprints
+É o Scrum Master que facilita diversos processos do Scrum, como as daily meetings, reuniões de planejamento de Sprint, produção de relatórios, review, retrospectiva e refinamento. <br>
+ **Sprints**
 É um período de tempo limitado a um mês ou menos, no qual uma versão incremental e usável de um produto é desenvolvida.
 Optamos por Sprints semanais visto a  equipe reduzida assim como o tempo  estava reduzido.
 # Equipe <br>
