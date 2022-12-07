@@ -4,7 +4,7 @@ As Definições, Acrônimos e Abreviações para entendimento do documento são:
 **REST:** Representational State Transfer (Transferência de Estado Representacional).<br>
 **HTTP:** Hypertext Transfer Protocol (Protocolo de Transferência de Hipertexto). <br>
 **App:** Application (Aplicativo).<br>
-** MongoDB:** MongoDB é um software de banco de dados orientado a documentos livre, de código aberto e multiplataforma, escrito na linguagem C + +. Classificado como um programa de banco de dados NoSQL, o MongoDB usa documentos semelhantes a JSON com esquemas.<br>
+**MongoDB**: MongoDB é um software de banco de dados orientado a documentos livre, de código aberto e multiplataforma, escrito na linguagem C + +. Classificado como um programa de banco de dados NoSQL, o MongoDB usa documentos semelhantes a JSON com esquemas.<br>
  **NoSQL:** O termo 'NoSQL' se refere a tipos não relacionais de bancos de dados, e esses bancos de dados armazenam dados em um formato diferente das tabelas relacionais.<br>
 ** JSON:** O formato JSON (JavaScript Object Notation).<br>
 **BOOTSTRAP:**: Bootstrap é um framework web com código-fonte aberto para desenvolvimento de componentes de interface e front-end para sites e aplicações web, usando HTML, CSS e JavaScript, baseado em modelos de design para a tipografia, melhorando a experiência do usuário em um site amigável e responsivo<br>
